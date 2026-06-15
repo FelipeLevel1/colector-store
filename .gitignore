@@ -1,0 +1,6 @@
+# Ignorar a pasta de conexões se ela tiver configurações sensíveis
+includes/db.php
+
+# Ignorar arquivos temporários do sistema
+.DS_Store
+Thumbs.db

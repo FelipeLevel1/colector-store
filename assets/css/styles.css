@@ -1,0 +1,107 @@
+/* Importação de fonte */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800&display=swap');
+
+:root {
+    --fundo-principal: #0D1117;
+    --fundo-card: #161B22;
+    --azul-destaque: #58A6FF;
+    --texto-branco: #F0F6FC;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Montserrat', sans-serif; background-color: var(--fundo-principal); color: var(--texto-branco); }
+
+/* --- Barra de Navegação --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 5%;
+    border-bottom: 1px solid #30363D;
+}
+
+.logo img { height: 100px; width: auto; }
+.menu a { color: var(--texto-branco); text-decoration: none; margin-left: 25px; font-weight: 700; transition: 0.3s; }
+.menu a:hover { color: var(--azul-destaque); }
+
+.user-actions { display: flex; align-items: center; gap: 20px; }
+.user-actions a { color: var(--texto-branco); transition: 0.3s; display: flex; align-items: center; }
+.user-actions a:hover { color: var(--azul-destaque); }
+
+/* Dropdown Menu */
+#dropdown-perfil.show { display: block !important; }
+#dropdown-perfil a:hover { color: var(--azul-destaque) !important; }
+
+/* --- Vitrine --- */
+.vitrine {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 40px;
+    padding: 50px 5%;
+}
+
+.card-produto {
+    background: var(--fundo-card);
+    border-radius: 8px;
+    border: 1px solid #30363D;
+    overflow: hidden;
+    padding: 20px;
+}
+
+.card-produto img { width: 100%; height: 250px; object-fit: contain; }
+.preco { font-size: 1.4rem; font-weight: 800; color: var(--azul-destaque); margin: 10px 0; }
+
+.card-produto button {
+    width: 100%;
+    padding: 12px;
+    background-color: transparent;
+    border: 1px solid var(--azul-destaque);
+    color: var(--azul-destaque);
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+.card-produto button:hover { background-color: var(--azul-destaque); color: var(--fundo-principal); }
+
+/* --- Formulários --- */
+.form-container {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: var(--fundo-card);
+    border: 1px solid #30363D;
+    border-radius: 8px;
+}
+
+.form-container input {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    background-color: var(--fundo-principal);
+    border: 1px solid #30363D;
+    color: var(--texto-branco);
+    border-radius: 4px;
+}
+
+.form-container button {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--azul-destaque);
+    color: var(--fundo-principal);
+    border: none;
+    border-radius: 4px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.imagem-produto { 
+    flex: 0 0 400px; /* Define um tamanho fixo de 400px para a imagem */
+}
+.imagem-produto img { 
+    width: 100%; 
+    height: auto; 
+    border-radius: 8px;
+    display: block; /* Remove espaços extras abaixo da imagem */
+}
